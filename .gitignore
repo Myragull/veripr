@@ -1,0 +1,34 @@
+# --- Secrets ---
+# .env will hold API keys and the database URL. It must never reach GitHub,
+# so it is ignored here before the file even exists.
+.env
+.env.*
+# An example file with no real values may be committed later.
+!.env.example
+
+# --- Python virtual environment ---
+# Recreated from requirements.txt on each machine, so it is never committed.
+.venv/
+
+# --- Python bytecode (generated automatically when code runs) ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Tool caches (pytest, ruff, coverage) ---
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Raw webhook payloads saved locally during development ---
+payloads/
+
+# --- Operating system junk files ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Editor settings (personal to each team member) ---
+.vscode/
+.idea/
